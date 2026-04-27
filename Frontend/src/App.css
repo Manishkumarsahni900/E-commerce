@@ -1,0 +1,104 @@
+.nav-ul li{
+  display: inline-block;
+  padding: 10px;
+  margin-right: 40px;
+}
+
+.nav-ul{
+  background-color: skyblue;
+  padding: 5px;
+  margin-left: -10px;
+  margin-right: -10px;
+}
+
+.nav-ul li a{
+  text-decoration: none;
+}
+
+.nav-right{
+  text-align: right;
+}
+
+.logo{
+  width: 40px;
+  height: 40px;
+  float: left;
+  border-radius: 50%;
+  margin-top: 3px;
+  margin-left: 20px;
+}
+
+.footer{
+  position:fixed;
+  bottom: 0%;
+  width: 100%;
+  text-align: center;
+  background-color: skyblue;
+  padding: 20px;
+}
+
+.register,.add-product{
+  margin-top: 2%;
+  margin-left: 25%;
+}
+
+.login{
+  margin-top: 2%;
+  margin-left: 25%;
+}
+
+.title{
+  margin: 25px;
+}
+
+.inputBox{
+  display: block;
+  margin: 25px;
+  padding: 8px;
+  width: 300px;
+  border: 1px solid skyblue;
+}
+
+.appButton{
+  margin: 25px;
+  padding: 8px;
+  width: 170px;
+  background-color: skyblue;
+  border: 1px solid black;
+  cursor: pointer;
+}
+
+.appButton:hover{
+  background-color: rgb(69, 189, 236);
+}
+
+.inputError{
+  display: block;
+  margin-left: 20px;
+  margin-top: -20px;
+  color: red;
+}
+
+.product-list{
+  text-align: center;
+  margin-top: 50px;
+}
+
+.product-list ul li{
+  display: inline-block;
+  border: 1px solid skyblue;
+  padding: 10px;
+  width: 150px;
+}
+
+.product-list ul{
+  margin: 0;
+}
+
+.search-product-box{
+  margin: 20px;
+  width: 400px;
+  height: 40px;
+  padding-left: 20px;
+  border: 1px solid skyblue;
+}
